@@ -2,10 +2,10 @@ A `docker-compose` configuration file is included to simplify the build & deploy
 
 # Build - No Cache
 
-This is only necessary when completely rebuilding the image to make sure all parts of the `py-fapi-31-slim` ***container/service*** are rebuilt for the image.
+This is only necessary when completely rebuilding the image to make sure all parts of the `php-5-6-cli` ***container/service*** are rebuilt for the image.
 
 ```bash
-sudo docker-compose -f ./docker-compose-build.yaml build --no-cache py-fapi-31-slim
+sudo docker-compose -f ./docker-compose-build.yaml build --no-cache php-5-6-cli
 ```
 
 # Build & Up
